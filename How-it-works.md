@@ -63,14 +63,14 @@ This approach allows to transform both the value and the name.
 
 There are several functions which help working with mmTransform:
 * `applyInputTransform` -- executes mmTransform for each field. If field is object and does not contain mmTransform, then executes transform for subfields.
-* `reduceTransforms` -- executes each function from array with result of previous function as argument. All common transformations defined at [/src/inputTypes/transforms.js](/) and may be useful in your code.
+* `reduceTransforms` -- executes each function from array with result of previous function as argument. All common transformations defined at [/src/inputTypes/transforms.js](/vitramir/apollo-model-mongodb/src/inputTypes/transforms.js) and may be useful in your code.
 
 ### mmTransformInput[KIND]
 Most common types use `reduceTransforms` to define mmTransform and  `fieldInputTransform` as first transformation.  This transformation tries to call `mmTransformInput[KIND]` if it exists.
 You may use this property if you want to add before middleware to existing transformations. For example `@db` directive.
 
 ## Return execution result to user
-Natively supported by Apollo fields _resolve_ _and_ are used. In most cases there is no need to transform data from DB, but some directives use this option:
+Natively supported by Apollo field's property `resolve` and directiveResolvers are used. In most cases there is no need to transform data from DB, but some directives use this option:
 * @db
 * @relation
 * @extRelation
