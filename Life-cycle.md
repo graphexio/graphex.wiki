@@ -1,6 +1,6 @@
 # Life Сycle
 ## Entry point
-`makeExecutablSchema` method defined at [/src/index.js](/src/index.js) is the entry point. It consists of these steps:
+`makeExecutablSchema` method defined at [/src/index.js](/vitramir/apollo-model-mongodb/src/index.js) is the entry point. It consists of these steps:
 * append AMM typeDefs, resolvers, etc. to user defined values
 * append typeDefs, resolvers, etc. from [Modules](./modules)
 * build schema using Apollo’s `makeExecutableSchema`
